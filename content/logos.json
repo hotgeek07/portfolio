@@ -3,19 +3,19 @@
     {
       "image": "/assets/uploads/black-logo.png",
       "name": "Hotgeek Graphics",
-      "industry": "Graphics Design",
+      "industry": "",
       "solid": false
     },
     {
       "image": "/assets/uploads/my-cake-lagos-logo.png",
       "name": "My Cake Lagos",
-      "industry": "Food and Beverage",
+      "industry": "",
       "solid": false
     },
     {
       "image": "/assets/uploads/bestinland-logo.png",
-      "name": "Bestinland Logo",
-      "industry": "Travels and Logistics",
+      "name": "Bestinland Logistics",
+      "industry": "",
       "solid": false
     }
   ]
