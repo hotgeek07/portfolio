@@ -22,6 +22,11 @@
       "solid": false,
       "image": "/assets/uploads/abiswave.png",
       "name": "Abiswave"
+    },
+    {
+      "solid": false,
+      "image": "/assets/uploads/fumigax-pro.png",
+      "name": "Fumigax Pro"
     }
   ]
 }
