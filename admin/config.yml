@@ -54,3 +54,10 @@ collections:
               - { label: Flyer image, name: image, widget: image, required: false, hint: "Any shape; all flyers display at the same height." }
               - { label: Event or brand, name: title, widget: string }
               - { label: Purpose, name: purpose, widget: string, required: false }
+
+      - name: cv
+        label: CV
+        file: content/cv.json
+        fields:
+          - { label: "CV file (PDF)", name: file, widget: file, required: false, hint: "Upload a PDF. Tip: put the month in the file name, e.g. Isaiah-Adeyinka-CV-Dec-2026.pdf" }
+          - { label: "Button text", name: label, widget: string, default: "Download CV" }
