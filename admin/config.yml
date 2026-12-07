@@ -39,7 +39,7 @@ collections:
             summary: "{{fields.campaign}} · {{fields.platform}}"
             fields:
               - { label: Post image, name: image, widget: image, required: false, hint: "4:5 portrait or square works best." }
-              - { label: Campaign name, name: campaign, widget: string }
+              - { label: Campaign name, name: campaign, widget: string, required: false, hint: "Optional. Leave empty and only the platform shows under the post." }
               - { label: Platform, name: platform, widget: select, options: ["Instagram", "X", "LinkedIn", "Facebook", "TikTok"], default: "Instagram" }
 
       - name: flyers
