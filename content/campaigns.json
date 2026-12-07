@@ -2,18 +2,34 @@
   "items": [
     {
       "image": "/assets/uploads/bobo-cd.png",
-      "campaign": "Campaign Name",
+      "campaign": "",
       "platform": "Instagram"
     },
     {
       "image": "/assets/uploads/bigi-cd.png",
-      "campaign": "Campaign name",
+      "campaign": "",
       "platform": "Instagram"
     },
     {
       "image": "/assets/uploads/beloxxi-cd.png",
-      "campaign": "Campaign name",
-      "platform": "X"
+      "campaign": "",
+      "platform": "Instagram"
+    },
+    {
+      "platform": "Instagram",
+      "image": "/assets/uploads/ds-cd.png"
+    },
+    {
+      "platform": "Instagram",
+      "image": "/assets/uploads/cover.png"
+    },
+    {
+      "platform": "Instagram",
+      "image": "/assets/uploads/pringles-cd.png"
+    },
+    {
+      "platform": "X",
+      "image": "/assets/uploads/fuel-2.png"
     }
   ]
 }
