@@ -2,6 +2,8 @@
    Isaiah Adeyinka — portfolio scripts
    ========================================================= */
 
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 /* ---------- Photoshop-style cursors ---------- */
 (() => {
   const W = 'stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"';
@@ -26,18 +28,25 @@
   root.setProperty('--cur-zoom-out', cur(ZOOM_OUT, 13, 13, 'zoom-out'));
 })();
 
-const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* ---------- Broken images: hide them so the placeholder shows ---------- */
+/* ---------- Broken work images: remove them so the placeholder shows ---------- */
 document.addEventListener('error', e => {
   if (e.target.tagName === 'IMG' && e.target.closest('.track')) e.target.remove();
 }, true);
 
-// Header logo falls back to text if the file is missing
+/* ---------- Header logo: fall back to text if the file is missing ---------- */
 (() => {
-  const logo = document.getElementById('brandLogo');
-  const fallback = () => { logo.remove(); document.querySelector('.brand .txt').style.display = 'inline'; };
-  if (logo.complete && logo.naturalWidth === 0) fallback(); else logo.addEventListener('error', fallback);
+  const onMissing = (img, fn) => {
+    if (!img) return;
+    if (img.complete && img.naturalWidth === 0) fn(); else img.addEventListener('error', fn);
+  };
+  const color = document.getElementById('brandLogo');
+  const white = document.getElementById('brandLogoWhite');   // optional
+  onMissing(white, () => white.remove());
+  onMissing(color, () => {
+    color.remove(); if (white) white.remove();
+    const txt = document.querySelector('.brand .txt');
+    if (txt) txt.style.display = 'inline';
+  });
 })();
 
 /* ---------- Header turns dark over dark sections ---------- */
@@ -50,7 +59,8 @@ const onScroll = () => {
   }));
 };
 window.addEventListener('scroll', onScroll, { passive: true });
-window.addEventListener('resize', onScroll); onScroll();
+window.addEventListener('resize', onScroll);
+onScroll();
 
 /* ---------- Slide-in menu ---------- */
 const menuBtn = document.getElementById('menuBtn');
@@ -59,15 +69,19 @@ const setMenu = open => {
   document.body.classList.toggle('menu-open', open);
   menuBtn.setAttribute('aria-expanded', open);
   menu.setAttribute('aria-hidden', !open);
-  if (open) menu.querySelector('.menu-close').focus();
+  if (open) { const c = menu.querySelector('.menu-close'); if (c) c.focus(); }
 };
 menuBtn.addEventListener('click', () => setMenu(true));
 menu.querySelectorAll('[data-close], .menu-nav a').forEach(el => el.addEventListener('click', () => setMenu(false)));
 
+/* ---------- Footer year ---------- */
+const yr = document.getElementById('yr');
+if (yr) yr.textContent = new Date().getFullYear();
+
 /* ---------- Count-up numbers (first time they come into view) ---------- */
 (() => {
-  const counters = document.querySelectorAll('[data-count]');
   if (reduceMotion) return;
+  const counters = document.querySelectorAll('[data-count]');
   const run = el => {
     const end = +el.dataset.count, suffix = el.dataset.suffix || '', dur = 1600, start = performance.now();
     const tick = now => {
@@ -92,11 +106,13 @@ menu.querySelectorAll('[data-close], .menu-nav a').forEach(el => el.addEventList
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 })();
 
-/* ---------- Work rows: built from content/work.json ---------- */
+/* =========================================================
+   WORK ROWS — built from the dashboard files in /content
+   ========================================================= */
 const COLORS = ['c1','c2','c3','c4','c5','c6','c7'];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const num = i => String(i + 1).padStart(2, '0');
-const img = (src, alt, cls = '') => src ? `<img src="${esc(src)}" alt="${esc(alt)}"${cls ? ` class="${cls}"` : ''} loading="lazy">` : '';
+const img = (src, alt, cls = '') => src ? `<img src="${esc(src)}" alt="${esc(alt)}"${cls ? ` class="${cls}"` : ''} loading="lazy" draggable="false">` : '';
 const caption = (a, b) => [a, b].filter(Boolean).map(esc).join(' · ');
 
 const TEMPLATES = {
@@ -118,52 +134,128 @@ const TEMPLATES = {
     </figure>`
 };
 
-// Shown if work.json can't be loaded (e.g. the page was opened by double-clicking)
+// Shown if the content files can't be loaded (e.g. page opened by double-clicking)
 const FALLBACK = {
   logos:     Array.from({ length: 8 }, () => ({ name: 'Brand name', industry: 'Industry' })),
   campaigns: Array.from({ length: 6 }, () => ({ campaign: 'Campaign name', platform: 'Instagram' })),
   flyers:    Array.from({ length: 6 }, () => ({ title: 'Event or brand', purpose: 'Purpose' }))
 };
 
-const setSpeeds = () => document.querySelectorAll('.marquee').forEach(m => {
-  const t = m.querySelector('.track');
-  const speed = +m.dataset.speed || 40;                       // pixels per second
-  t.style.setProperty('--dur', (t.scrollWidth / 2 / speed) + 's');
-});
+/* ---------- Marquees: auto-glide + swipe/drag with momentum ---------- */
+const marquees = [];
+const measure = () => marquees.forEach(s => { s.half = s.t.scrollWidth / 2; });
 
 const startMarquee = t => {
-  if (reduceMotion || !t.children.length) return;
+  if (!t.children.length) return;
+  const m = t.closest('.marquee');
+
+  // Duplicate the items so the row loops forever without a gap
   const originals = [...t.children];
   const addCopy = () => originals.forEach(c => {
     const k = c.cloneNode(true); k.setAttribute('aria-hidden', 'true'); t.appendChild(k);
   });
   let guard = 0;
-  while (t.scrollWidth < window.innerWidth && guard++ < 10) addCopy();  // fill the screen
+  while (t.scrollWidth < window.innerWidth && guard++ < 10) addCopy();
   const setCount = t.children.length;
-  for (let i = 0; i < setCount; i++) {                                 // then double for a seamless loop
+  for (let i = 0; i < setCount; i++) {
     const k = t.children[i].cloneNode(true); k.setAttribute('aria-hidden', 'true'); t.appendChild(k);
   }
-  t.addEventListener('load', setSpeeds, true);                         // re-time as images load
+
+  const s = {
+    m, t, x: 0, half: t.scrollWidth / 2,
+    speed: reduceMotion ? 0 : (+m.dataset.speed || 40),   // auto-glide, pixels per second
+    hover: false, drag: false, moved: false,
+    startX: 0, startOffset: 0, lastX: 0, lastT: 0, vel: 0
+  };
+  marquees.push(s);
+
+  // Pause the glide while a mouse hovers, so designs are easy to click
+  m.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') s.hover = true; });
+  m.addEventListener('pointerleave', () => { s.hover = false; });
+
+  // Swipe (finger) or drag (mouse)
+  m.addEventListener('pointerdown', e => {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    s.drag = true; s.moved = false; s.vel = 0;
+    s.startX = s.lastX = e.clientX; s.startOffset = s.x; s.lastT = performance.now();
+  });
+  m.addEventListener('pointermove', e => {
+    if (!s.drag) return;
+    const dx = e.clientX - s.startX;
+    if (!s.moved && Math.abs(dx) > 6) {                    // a real swipe, not a tap
+      s.moved = true; m.classList.add('dragging');
+      try { m.setPointerCapture(e.pointerId); } catch (_) {}
+    }
+    if (!s.moved) return;
+    const now = performance.now(), dt = (now - s.lastT) / 1000;
+    if (dt > 0) s.vel = Math.max(-3000, Math.min(3000, (e.clientX - s.lastX) / dt));
+    s.lastX = e.clientX; s.lastT = now;
+    s.x = s.startOffset + dx;
+  });
+  const endDrag = () => {
+    if (!s.drag) return;
+    s.drag = false; m.classList.remove('dragging');
+    if (performance.now() - s.lastT > 80) s.vel = 0;       // finger stopped before release → no fling
+  };
+  m.addEventListener('pointerup', endDrag);
+  m.addEventListener('pointercancel', endDrag);
+  m.addEventListener('lostpointercapture', endDrag);
+
+  // After a swipe, the release shouldn't count as a click (so the lightbox doesn't open)
+  m.addEventListener('click', e => {
+    if (s.moved) { e.stopPropagation(); e.preventDefault(); s.moved = false; }
+  }, true);
+  m.addEventListener('dragstart', e => e.preventDefault());
+
+  t.addEventListener('load', measure, true);               // re-measure as images load
 };
 
+// One animation loop drives every row
+let lastFrame = performance.now();
+const frame = now => {
+  const dt = Math.min((now - lastFrame) / 1000, 0.05);
+  lastFrame = now;
+  const paused = document.body.classList.contains('paused');
+  marquees.forEach(s => {
+    if (!s.drag) {
+      if (Math.abs(s.vel) > 8) {                           // momentum after a flick
+        s.x += s.vel * dt;
+        s.vel *= Math.pow(0.04, dt);                       // lower = stops sooner, higher = glides longer
+      } else {
+        s.vel = 0;
+        if (!s.hover && !paused) s.x -= s.speed * dt;      // normal glide to the left
+      }
+    }
+    if (s.half > 0) s.x = ((s.x % s.half) - s.half) % s.half; // seamless wrap-around
+    s.t.style.transform = `translate3d(${s.x}px,0,0)`;
+  });
+  requestAnimationFrame(frame);
+};
+requestAnimationFrame(frame);
+
+// Load your work and build the rows
 const LISTS = ['logos', 'campaigns', 'flyers'];
 Promise.all(LISTS.map(key =>
   fetch(`content/${key}.json`, { cache: 'no-store' })
     .then(r => r.ok ? r.json() : Promise.reject())
     .then(d => Array.isArray(d.items) ? d.items : [])
-    .catch(() => null)                                   // null = couldn't load → show placeholders
+    .catch(() => null)                                     // null = couldn't load → placeholders
 )).then(results => {
   LISTS.forEach((key, i) => {
     const t = document.querySelector(`.track[data-list="${key}"]`);
+    if (!t) return;
     const items = results[i] ?? FALLBACK[key];
-    if (!items.length) { t.closest('section').hidden = true; return; }   // empty list hides the section
+    if (!items.length) { t.closest('section').hidden = true; return; }  // empty list hides the section
     t.innerHTML = items.map(TEMPLATES[key]).join('');
     startMarquee(t);
   });
-  setSpeeds();
+  measure();
 });
 
-/* ---------- Lightbox: click to check a design (pauses all rows) ---------- */
+window.addEventListener('load', measure);
+window.addEventListener('resize', measure);
+
+/* ---------- Lightbox: click or tap a design to see it full-size ---------- */
 const lb = document.getElementById('lb');
 const lbImg = lb.querySelector('img');
 const closeLb = () => { lb.classList.remove('show'); document.body.classList.remove('paused'); };
