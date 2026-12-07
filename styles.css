@@ -210,7 +210,6 @@ footer h2 em{color:var(--brand);font-size:1.1em;line-height:0}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none}.pill,.blob{animation:none}
-  .track{animation:none}.marquee{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
 }
 
 /* ---------- Mobile ---------- */
