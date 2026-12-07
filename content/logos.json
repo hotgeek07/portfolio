@@ -27,6 +27,11 @@
       "solid": false,
       "image": "/assets/uploads/fumigax-pro.png",
       "name": "Fumigax Pro"
+    },
+    {
+      "solid": false,
+      "image": "/assets/uploads/nion-logo.png",
+      "name": "Nion Agency"
     }
   ]
 }
