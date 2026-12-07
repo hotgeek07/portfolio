@@ -6,13 +6,12 @@
 <title>Isaiah Adeyinka — Graphic Designer</title>
 <meta name="description" content="Isaiah Adeyinka is a Lagos-based graphic designer creating logos, social media campaigns, and flyers. 280+ designs delivered.">
 <meta name="theme-color" content="#00C124">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" href="assets/my-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
@@ -28,7 +27,7 @@
   </div>
 </header>
 
-<!-- ================= SLIDE-IN MENU ================= -->
+<!-- Slide-in menu -->
 <div class="menu" id="menu" aria-hidden="true">
   <div class="menu-overlay" data-close></div>
   <aside class="menu-panel" role="dialog" aria-label="Site menu">
@@ -42,9 +41,8 @@
       <div class="menu-social">
         <p class="menu-label">Social</p>
         <div class="menu-icons">
-          <a class="icon-link" href="https://www.linkedin.com/in/soluade-isaiah" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-          <a class="icon-link" href="https://www.behance.net/soluadeisaiah" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance" aria-hidden="true"></i></a>
-          <a class="icon-link" href="https://www.pinterest.com/hotgeekgraphics" target="_blank" rel="noopener" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p" aria-hidden="true"></i></a>
+          <a class="icon-link" href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+          <a class="icon-link" href="https://www.behance.net/YOUR-HANDLE" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance" aria-hidden="true"></i></a>
         </div>
       </div>
       <nav class="menu-nav">
@@ -58,11 +56,7 @@
 
     <div class="menu-contact">
       <p class="menu-label">Get in touch</p>
-      <div class="menu-contact-row">
-        <a class="menu-mail" href="mailto:soluadetestimony45@gmail.com">soluadetestimony45@gmail.com</a>
-        <a class="icon-link" href="https://wa.me/2348154206942?text=Hi%20Isaiah%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-      </div>
-      <a class="menu-cv" data-cv hidden href="#" target="_blank" rel="noopener"><span class="cv-text">Download CV</span> <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+      <a class="menu-mail" href="mailto:soluadetestimony45@gmail.com">soluadetestimony45@gmail.com</a>
     </div>
   </aside>
 </div>
@@ -71,12 +65,8 @@
 
   <!-- ================= HERO ================= -->
   <section class="wrap hero">
-    <h1 class="reveal">
-      <span class="line">I'm Isaiah, <span class="pill" aria-hidden="true"></span> I&nbsp;design</span>
-      <span class="line">brands that&nbsp;<em>stick</em>.</span>
-    </h1>
-    <p class="reveal">A graphic designer in Lagos, Nigeria. I create logos, social media campaigns, and flyers that help startups and growing businesses look as good as they are.</p>
-    <a class="cv-btn" data-cv hidden href="#" target="_blank" rel="noopener"><span class="cv-text">Download CV</span> <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+    <h1 class="reveal">I'm Isaiah, <span class="pill" aria-hidden="true"><!-- Optional: <video src="assets/hero.mp4" autoplay muted loop playsinline></video> --></span> I design brands people <em>remember</em>.</h1>
+    <p class="reveal">Graphic designer in Lagos, Nigeria. I make logos, social media campaigns, and flyers for startups and growing brands, and I bring a software engineering brain to the work.</p>
     <div class="stats reveal">
       <div class="stat"><b data-count="280" data-suffix="+">280+</b><span>Designs delivered</span></div>
       <div class="stat"><b data-count="200" data-suffix="+">200+</b><span>Freelance visuals</span></div>
@@ -90,7 +80,7 @@
     <section class="block role-head" id="work">
       <div class="wrap">
         <p class="eyebrow reveal">2024 — Present</p>
-        <h2 class="reveal">Freelance Graphic Designer&nbsp;at <span class="ul">Hotgeek&nbsp;Graphics</span></h2>
+        <h2 class="reveal">Freelance Graphic Designer<br>at <span class="ul">Hotgeek Graphics</span></h2>
         <p class="lead reveal">Logos, brand identities, social campaigns, and promotional design for startups in trading automation, creative tech, and beyond. 200+ visuals delivered.</p>
         <div class="jump reveal">
           <a href="#logos">Logos</a>
@@ -100,7 +90,7 @@
       </div>
     </section>
 
-    <!-- 01 LOGOS (filled from the dashboard: content/logos.json) -->
+    <!-- 01 LOGOS (filled from content/work.json) -->
     <section class="block" id="logos">
       <div class="wrap">
         <p class="eyebrow reveal">01 — Logos</p>
@@ -110,7 +100,7 @@
       <div class="marquee" data-speed="45"><div class="track" data-list="logos"></div></div>
     </section>
 
-    <!-- 02 SOCIAL CAMPAIGNS (filled from the dashboard: content/campaigns.json) -->
+    <!-- 02 SOCIAL CAMPAIGNS (filled from content/work.json) -->
     <section class="block" id="campaigns">
       <div class="wrap">
         <p class="eyebrow reveal">02 — Social media campaigns</p>
@@ -120,7 +110,7 @@
       <div class="marquee" data-speed="40"><div class="track" data-list="campaigns"></div></div>
     </section>
 
-    <!-- 03 FLYERS (filled from the dashboard: content/flyers.json) -->
+    <!-- 03 FLYERS (filled from content/work.json) -->
     <section class="block" id="flyers">
       <div class="wrap">
         <p class="eyebrow reveal">03 — Flyers</p>
@@ -174,22 +164,15 @@
     </div>
   </section>
 
-  <!-- ================= ABOUT (with photo) ================= -->
+  <!-- ================= ABOUT ================= -->
   <section class="block" id="about">
     <div class="wrap">
-      <div class="about-grid">
-        <figure class="about-photo reveal">
-          <img src="assets/me.png" alt="Portrait of Isaiah Adeyinka" loading="lazy">
-        </figure>
-        <div>
-          <p class="eyebrow reveal">About</p>
-          <h2 class="reveal">A designer who also <em>reads the code</em>.</h2>
-          <p class="lead reveal">I'm studying Software Engineering at Olabisi Onabanjo University. Knowing HTML, CSS, and Python means my designs reach developers in a form they can actually build.</p>
-          <div class="chips reveal">
-            <span>Brand Identity</span><span>Logo Design</span><span>Social Media Design</span><span>Digital Design</span>
-            <span>Typography</span><span>Photo Manipulation &amp; Retouching</span><span>Brand Consistency</span>
-          </div>
-        </div>
+      <p class="eyebrow reveal">About</p>
+      <h2 class="reveal">A designer who also <em>reads the code</em>.</h2>
+      <p class="lead reveal">I'm studying Software Engineering at Olabisi Onabanjo University. Knowing HTML, CSS, and Python means my designs reach developers in a form they can actually build.</p>
+      <div class="chips reveal">
+        <span>Brand Identity</span><span>Logo Design</span><span>Social Media Design</span><span>Digital Design</span>
+        <span>Typography</span><span>Photo Manipulation &amp; Retouching</span><span>Brand Consistency</span>
       </div>
       <div class="cols reveal">
         <div><h3>Tools</h3><p>Adobe Photoshop<br>Adobe Illustrator</p></div>
@@ -220,10 +203,9 @@
       <a class="chip-link" href="mailto:soluadetestimony45@gmail.com">soluadetestimony45@gmail.com</a>
     </div>
     <div class="f-group">
-      <a class="chip-link" href="https://wa.me/2348154206942?text=Hi%20Isaiah%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>&nbsp; +234 815 420 6942</a>
-      <a class="icon-link" href="https://www.linkedin.com/in/soluade-isaiah" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-      <a class="icon-link" href="https://www.behance.net/soluadeisaiah" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance" aria-hidden="true"></i></a>
-      <a class="icon-link" href="https://www.pinterest.com/hotgeekgraphics" target="_blank" rel="noopener" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p" aria-hidden="true"></i></a>
+      <a class="chip-link" href="tel:+2348154206942">+234 815 420 6942</a>
+      <a class="icon-link" href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+      <a class="icon-link" href="https://www.behance.net/YOUR-HANDLE" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance" aria-hidden="true"></i></a>
     </div>
     <div class="f-right">
       <em>signed, isaiah.</em>
@@ -234,6 +216,6 @@
 
 <div id="lb" aria-hidden="true"><img alt=""></div>
 
-<script src="script.js?v=6"></script>
+<script src="script.js"></script>
 </body>
 </html>
