@@ -73,7 +73,9 @@ body.menu-open .menu-nav a:nth-of-type(4){transition-delay:.3s}
 
 /* ---------- Hero ---------- */
 .hero{padding:clamp(72px,10vw,128px) 0 100px}
-.hero h1{font-size:clamp(40px,7.2vw,100px);line-height:1.05;letter-spacing:-.04em;font-weight:500;max-width:1100px}
+.hero h1{font-size:clamp(36px,6.4vw,92px);line-height:1.08;letter-spacing:-.04em;font-weight:500}
+.hero h1 .line{display:block;white-space:nowrap}
+@media(max-width:600px){.hero h1 .line{display:inline;white-space:normal}}
 .hero h1 em{color:var(--accent);letter-spacing:-.01em;font-size:1.12em;line-height:0}
 .pill{display:inline-block;width:clamp(100px,13vw,180px);height:clamp(48px,6vw,82px);border-radius:999px;vertical-align:middle;margin:0 .08em;position:relative;top:-.06em;overflow:hidden;
   background:linear-gradient(120deg,var(--brand),#A3E635,#0F766E,var(--brand));background-size:300% 300%;animation:shift 6s ease infinite}
