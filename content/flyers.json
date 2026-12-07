@@ -1,7 +1,23 @@
 {
   "items": [
-    { "image": "", "title": "Event or brand", "purpose": "Purpose" },
-    { "image": "", "title": "Event or brand", "purpose": "Purpose" },
-    { "image": "", "title": "Event or brand", "purpose": "Purpose" }
+    {
+      "image": "/assets/uploads/aanu.png",
+      "title": "Birthday Flyer",
+      "purpose": ""
+    },
+    {
+      "image": "/assets/uploads/lka-red.png",
+      "title": "Event Flyer",
+      "purpose": "Purpose"
+    },
+    {
+      "image": "/assets/uploads/riribliss.png",
+      "title": "Brand Flyer",
+      "purpose": "Purpose"
+    },
+    {
+      "image": "/assets/uploads/vh-2.png",
+      "title": "Brand Flyer"
+    }
   ]
 }
