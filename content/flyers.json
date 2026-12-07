@@ -18,6 +18,14 @@
     {
       "image": "/assets/uploads/vh-2.png",
       "title": "Brand Flyer"
+    },
+    {
+      "image": "/assets/uploads/lebron.png",
+      "title": "Sport Flyer"
+    },
+    {
+      "image": "/assets/uploads/facebook-post.png",
+      "title": "Graduation Flyer"
     }
   ]
 }
