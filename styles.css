@@ -111,15 +111,14 @@ body.menu-open .menu-nav a:nth-of-type(4){transition-delay:.3s}
 .jump a{padding:10px 18px;border-radius:999px;border:1px solid #3a3a3a;font-size:14px;font-weight:500;transition:.2s}
 .jump a:hover{border-color:var(--brand);background:var(--brand);color:#0B0B0B}
 
-/* ---------- Marquee (sideways-moving rows) ---------- */
-.marquee{overflow:hidden;margin-top:28px;padding:28px 0;
+/* ---------- Marquee (moving + swipeable rows) ---------- */
+.marquee{overflow:hidden;margin-top:28px;padding:28px 0;touch-action:pan-y;user-select:none;-webkit-user-select:none;
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);
           mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
-.track{display:flex;align-items:flex-start;width:max-content;animation:slide var(--dur,40s) linear infinite}
+.track{display:flex;align-items:flex-start;width:max-content;will-change:transform}
 .track > *{flex:none;margin:0 20px 0 0}
-.marquee:hover .track, body.paused .track{animation-play-state:paused}
-@keyframes slide{to{transform:translateX(-50%)}}
-.zoom, .zoom *{cursor:var(--cur-zoom,zoom-in)}
+.marquee img{-webkit-user-drag:none;user-drag:none}
+.marquee.dragging, .marquee.dragging *{cursor:grabbing !important}
 
 /* Hover zoom on every card */
 .track > figure{position:relative;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
