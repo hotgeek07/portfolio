@@ -3,7 +3,7 @@ backend:
   repo: hotgeek07/portfolio
   branch: main
 
-site_url: site_url: https://isaiahadeyinka.netlify.app
+site_url: https://isaiahadeyinka.netlify.app
 logo_url: /assets/my-logo.png
 
 media_folder: "assets/uploads"
