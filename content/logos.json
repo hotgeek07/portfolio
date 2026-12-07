@@ -1,8 +1,28 @@
 {
   "items": [
-    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false },
-    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false },
-    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false },
-    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false }
+    {
+      "image": "/assets/uploads/black-logo.png",
+      "name": "Hotgeek Graphics",
+      "industry": "Industry",
+      "solid": false
+    },
+    {
+      "image": "",
+      "name": "Brand name",
+      "industry": "Industry",
+      "solid": false
+    },
+    {
+      "image": "",
+      "name": "Brand name",
+      "industry": "Industry",
+      "solid": false
+    },
+    {
+      "image": "",
+      "name": "Brand name",
+      "industry": "Industry",
+      "solid": false
+    }
   ]
 }
