@@ -187,6 +187,7 @@ footer h2 em{color:var(--brand);font-size:1.1em;line-height:0}
 .cta-outline{display:inline-block;margin-top:28px;padding:.12em .65em .18em;border:2px solid #fff;border-radius:999px;font-size:clamp(26px,4.6vw,60px);font-weight:500;letter-spacing:-.035em;line-height:1.2;transition:background .25s,color .25s,border-color .25s}
 .cta-outline:hover{background:var(--brand);border-color:var(--brand);color:#0B0B0B}
 .f-bottom{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:16px}
+.f-center,.f-bottom{width:100%}
 .f-group{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .chip-link{display:inline-block;padding:7px 16px;border:1px solid rgba(255,255,255,.85);border-radius:999px;font-size:14px;font-weight:500;transition:.2s;white-space:nowrap}
 .chip-link:hover{background:var(--brand);border-color:var(--brand);color:#0B0B0B}
