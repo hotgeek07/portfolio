@@ -3,8 +3,8 @@
     {
       "image": "/assets/uploads/black-logo.png",
       "name": "Hotgeek Graphics",
-      "industry": "Industry",
-      "solid": false
+      "industry": "",
+      "solid": true
     },
     {
       "image": "",
