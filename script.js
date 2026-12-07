@@ -271,3 +271,17 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') { closeLb(); setMenu(false); }
 });
+
+/* ---------- CV button (from the dashboard) ---------- */
+fetch('content/cv.json', { cache: 'no-store' })
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(cv => {
+    if (!cv.file) return;                               // no CV uploaded yet → buttons stay hidden
+    document.querySelectorAll('[data-cv]').forEach(a => {
+      a.href = cv.file;
+      const t = a.querySelector('.cv-text');
+      if (t && cv.label) t.textContent = cv.label;
+      a.hidden = false;
+    });
+  })
+  .catch(() => {});
