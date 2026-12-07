@@ -232,3 +232,5 @@ footer h2 em{color:var(--brand);font-size:1.1em;line-height:0}
   .hero h1 .line{display:inline;white-space:normal}
   .hero p{font-size:16px}
 }
+
+.menu-contact-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
