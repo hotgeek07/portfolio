@@ -3,25 +3,19 @@
     {
       "image": "/assets/uploads/black-logo.png",
       "name": "Hotgeek Graphics",
-      "industry": "",
+      "industry": "Graphics Design",
       "solid": false
     },
     {
-      "image": "",
-      "name": "Brand name",
-      "industry": "Industry",
+      "image": "/assets/uploads/my-cake-lagos-logo.png",
+      "name": "My Cake Lagos",
+      "industry": "Food and Beverage",
       "solid": false
     },
     {
-      "image": "",
-      "name": "Brand name",
-      "industry": "Industry",
-      "solid": false
-    },
-    {
-      "image": "",
-      "name": "Brand name",
-      "industry": "Industry",
+      "image": "/assets/uploads/bestinland-logo.png",
+      "name": "Bestinland Logo",
+      "industry": "Travels and Logistics",
       "solid": false
     }
   ]
