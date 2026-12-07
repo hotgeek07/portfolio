@@ -285,3 +285,11 @@ fetch('content/cv.json', { cache: 'no-store' })
     });
   })
   .catch(() => {});
+
+/* ---------- About photo: hide the frame if the image is missing ---------- */
+(() => {
+  const p = document.querySelector('.about-photo img');
+  if (!p) return;
+  const hide = () => p.closest('.about-photo').remove();
+  if (p.complete && p.naturalWidth === 0) hide(); else p.addEventListener('error', hide);
+})();
