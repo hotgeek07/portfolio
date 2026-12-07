@@ -17,6 +17,11 @@
       "name": "Bestinland Logistics",
       "industry": "",
       "solid": false
+    },
+    {
+      "solid": false,
+      "image": "/assets/uploads/abiswave.png",
+      "name": "Abiswave"
     }
   ]
 }
