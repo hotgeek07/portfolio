@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Isaiah Adeyinka — Graphic Designer</title>
+<meta name="description" content="Isaiah Adeyinka is a Lagos-based graphic designer creating logos, social media campaigns, and flyers. 280+ designs delivered.">
+<meta name="theme-color" content="#00C124">
+<link rel="icon" href="assets/my-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Home">
+      <img id="brandLogo" src="assets/my-logo.png" alt="Isaiah Adeyinka logo">
+      <span class="txt">Isaiah<span>.</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">
+      <span class="label">menu</span><span class="bars" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+
+<!-- Slide-in menu -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-overlay" data-close></div>
+  <aside class="menu-panel" role="dialog" aria-label="Site menu">
+    <button class="menu-close" data-close aria-label="Close menu">
+      <svg viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6">
+        <rect x="1" y="1" width="26" height="26" rx="3"/><path d="M7 7l14 14M21 7L7 21"/>
+      </svg>
+    </button>
+
+    <div class="menu-grid">
+      <div class="menu-social">
+        <p class="menu-label">Social</p>
+        <div class="menu-icons">
+          <a class="icon-link" href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+          <a class="icon-link" href="https://www.behance.net/YOUR-HANDLE" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <nav class="menu-nav">
+        <p class="menu-label">Menu</p>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About me</a>
+        <a href="#contact">Contacts</a>
+      </nav>
+    </div>
+
+    <div class="menu-contact">
+      <p class="menu-label">Get in touch</p>
+      <a class="menu-mail" href="mailto:soluadetestimony45@gmail.com">soluadetestimony45@gmail.com</a>
+    </div>
+  </aside>
+</div>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="wrap hero">
+    <h1 class="reveal">I'm Isaiah, <span class="pill" aria-hidden="true"><!-- Optional: <video src="assets/hero.mp4" autoplay muted loop playsinline></video> --></span> I design brands people <em>remember</em>.</h1>
+    <p class="reveal">Graphic designer in Lagos, Nigeria. I make logos, social media campaigns, and flyers for startups and growing brands, and I bring a software engineering brain to the work.</p>
+    <div class="stats reveal">
+      <div class="stat"><b data-count="280" data-suffix="+">280+</b><span>Designs delivered</span></div>
+      <div class="stat"><b data-count="200" data-suffix="+">200+</b><span>Freelance visuals</span></div>
+      <div class="stat"><b data-count="2" data-suffix="+ yrs">2+ yrs</b><span>Freelance, nonprofit &amp; agency</span></div>
+    </div>
+  </section>
+
+  <!-- ================= DARK WORK AREA ================= -->
+  <div class="dark">
+
+    <section class="block role-head" id="work">
+      <div class="wrap">
+        <p class="eyebrow reveal">2024 — Present</p>
+        <h2 class="reveal">Freelance Graphic Designer<br>at <span class="ul">Hotgeek Graphics</span></h2>
+        <p class="lead reveal">Logos, brand identities, social campaigns, and promotional design for startups in trading automation, creative tech, and beyond. 200+ visuals delivered.</p>
+        <div class="jump reveal">
+          <a href="#logos">Logos</a>
+          <a href="#campaigns">Social media campaigns</a>
+          <a href="#flyers">Flyers</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 LOGOS (filled from content/work.json) -->
+    <section class="block" id="logos">
+      <div class="wrap">
+        <p class="eyebrow reveal">01 — Logos</p>
+        <h2 class="reveal">Marks that hold up in <em>black and white</em>.</h2>
+        <p class="lead reveal">A good logo works without colour. These are shown in monochrome so you see the shape and nothing else. Click any one for a closer look.</p>
+      </div>
+      <div class="marquee" data-speed="45"><div class="track" data-list="logos"></div></div>
+    </section>
+
+    <!-- 02 SOCIAL CAMPAIGNS (filled from content/work.json) -->
+    <section class="block" id="campaigns">
+      <div class="wrap">
+        <p class="eyebrow reveal">02 — Social media campaigns</p>
+        <h2 class="reveal">Campaigns built for the <em>scroll</em>.</h2>
+        <p class="lead reveal">Every post has about a second to earn attention. These campaigns are designed to get that second and stay recognisable post after post.</p>
+      </div>
+      <div class="marquee" data-speed="40"><div class="track" data-list="campaigns"></div></div>
+    </section>
+
+    <!-- 03 FLYERS (filled from content/work.json) -->
+    <section class="block" id="flyers">
+      <div class="wrap">
+        <p class="eyebrow reveal">03 — Flyers</p>
+        <h2 class="reveal">Flyers that get <em>read</em>.</h2>
+        <p class="lead reveal">Events, launches, and promotions, laid out so the one thing that matters lands first.</p>
+      </div>
+      <div class="marquee" data-speed="35"><div class="track" data-list="flyers"></div></div>
+    </section>
+  </div>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section class="block" id="experience">
+    <div class="wrap">
+      <p class="eyebrow reveal">Experience</p>
+      <h2 class="reveal">Where I've worked</h2>
+
+      <div class="row reveal">
+        <p class="when">2024 — Present<br>Freelance</p>
+        <div>
+          <h3>Freelance Graphic Designer <span>at Hotgeek Graphics</span></h3>
+          <ul>
+            <li>Designed 200+ visuals, including logos, social media graphics, flyers, and promotional materials.</li>
+            <li>Created brand identity concepts and brand books from startup briefs in trading automation and creative tech.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row reveal">
+        <p class="when">May 2025 — May 2026<br>Remote</p>
+        <div>
+          <h3>Graphic Designer <span>at Africa of Our Dream Education Initiative</span></h3>
+          <ul>
+            <li>Produced 60+ graphics, infographics, banners, and promotional materials for fundraising campaigns, events, and awareness projects.</li>
+            <li>Kept the brand consistent across social media, the website, and print.</li>
+            <li>Designed presentations for internal teams and external partners.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row reveal">
+        <p class="when">Feb 2026 — Apr 2026<br>Remote</p>
+        <div>
+          <h3>Graphic Design Intern <span>at AphroGang Designs</span></h3>
+          <ul>
+            <li>Designed 20+ brand and campaign visuals for the agency and its clients across social media, websites, and newsletters.</li>
+            <li>Supported senior designers on layout, colour, and typography for brand identity projects.</li>
+            <li>Delivered on agreed timelines with regular progress reports to the ops lead.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <p class="eyebrow reveal">About</p>
+      <h2 class="reveal">A designer who also <em>reads the code</em>.</h2>
+      <p class="lead reveal">I'm studying Software Engineering at Olabisi Onabanjo University. Knowing HTML, CSS, and Python means my designs reach developers in a form they can actually build.</p>
+      <div class="chips reveal">
+        <span>Brand Identity</span><span>Logo Design</span><span>Social Media Design</span><span>Digital Design</span>
+        <span>Typography</span><span>Photo Manipulation &amp; Retouching</span><span>Brand Consistency</span>
+      </div>
+      <div class="cols reveal">
+        <div><h3>Tools</h3><p>Adobe Photoshop<br>Adobe Illustrator</p></div>
+        <div><h3>Technical</h3><p>HTML, CSS, Python</p></div>
+        <div><h3>Education</h3><p>B.Sc Software Engineering<br>Olabisi Onabanjo University (in view)</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact">
+  <div class="f-bg">
+    <!-- Optional: add your own looping video and it replaces the shape:
+         <video src="assets/footer.mp4" autoplay muted loop playsinline></video> -->
+    <div class="blob-wrap"><div class="blob"></div></div>
+  </div>
+
+  <div class="f-center wrap">
+    <div>
+      <h2 class="reveal">Got a brand to <em>build?</em></h2>
+      <a class="cta-outline reveal" href="mailto:soluadetestimony45@gmail.com">Tell me about it</a>
+    </div>
+  </div>
+
+  <div class="f-bottom wrap">
+    <div class="f-left">
+      <a class="chip-link" href="mailto:soluadetestimony45@gmail.com">soluadetestimony45@gmail.com</a>
+    </div>
+    <div class="f-group">
+      <a class="chip-link" href="tel:+2348154206942">+234 815 420 6942</a>
+      <a class="icon-link" href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+      <a class="icon-link" href="https://www.behance.net/YOUR-HANDLE" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance" aria-hidden="true"></i></a>
+    </div>
+    <div class="f-right">
+      <em>signed, isaiah.</em>
+      <small>© <span id="yr"></span> Soluade Isaiah Adeyinka · Lagos</small>
+    </div>
+  </div>
+</footer>
+
+<div id="lb" aria-hidden="true"><img alt=""></div>
+
+<script src="script.js"></script>
+</body>
+</html>

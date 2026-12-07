@@ -1,0 +1,56 @@
+backend:
+  name: github
+  repo: hotgeek07/portfolio
+  branch: main
+
+site_url: https://YOUR-SITE.netlify.app    # CHANGE: your Netlify address
+logo_url: /assets/my-logo.png
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: work
+    label: Portfolio work
+    editor: { preview: false }
+    files:
+
+      - name: logos
+        label: Logos
+        file: content/logos.json
+        fields:
+          - label: Logos
+            name: items
+            widget: list
+            summary: "{{fields.name}} · {{fields.industry}}"
+            fields:
+              - { label: Logo image, name: image, widget: image, required: false, hint: "Transparent PNG or SVG, cropped tight. A black version looks best." }
+              - { label: Brand name, name: name, widget: string }
+              - { label: Industry, name: industry, widget: string, required: false }
+              - { label: Show as solid black, name: solid, widget: boolean, default: false, required: false }
+
+      - name: campaigns
+        label: Social media campaigns
+        file: content/campaigns.json
+        fields:
+          - label: Campaign posts
+            name: items
+            widget: list
+            summary: "{{fields.campaign}} · {{fields.platform}}"
+            fields:
+              - { label: Post image, name: image, widget: image, required: false, hint: "4:5 portrait or square works best." }
+              - { label: Campaign name, name: campaign, widget: string }
+              - { label: Platform, name: platform, widget: select, options: ["Instagram", "X", "LinkedIn", "Facebook", "TikTok"], default: "Instagram" }
+
+      - name: flyers
+        label: Flyers
+        file: content/flyers.json
+        fields:
+          - label: Flyers
+            name: items
+            widget: list
+            summary: "{{fields.title}} · {{fields.purpose}}"
+            fields:
+              - { label: Flyer image, name: image, widget: image, required: false, hint: "Any shape; all flyers display at the same height." }
+              - { label: Event or brand, name: title, widget: string }
+              - { label: Purpose, name: purpose, widget: string, required: false }

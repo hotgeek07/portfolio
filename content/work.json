@@ -1,0 +1,28 @@
+{
+  "logos": [
+    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false },
+    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false },
+    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false },
+    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false },
+    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false },
+    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false },
+    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false },
+    { "image": "", "name": "Brand name", "industry": "Industry", "solid": false }
+  ],
+  "campaigns": [
+    { "image": "", "campaign": "Campaign name", "platform": "Instagram" },
+    { "image": "", "campaign": "Campaign name", "platform": "Instagram" },
+    { "image": "", "campaign": "Campaign name", "platform": "Instagram" },
+    { "image": "", "campaign": "Campaign name", "platform": "X" },
+    { "image": "", "campaign": "Campaign name", "platform": "X" },
+    { "image": "", "campaign": "Campaign name", "platform": "LinkedIn" }
+  ],
+  "flyers": [
+    { "image": "", "title": "Event or brand", "purpose": "Purpose" },
+    { "image": "", "title": "Event or brand", "purpose": "Purpose" },
+    { "image": "", "title": "Event or brand", "purpose": "Purpose" },
+    { "image": "", "title": "Event or brand", "purpose": "Purpose" },
+    { "image": "", "title": "Event or brand", "purpose": "Purpose" },
+    { "image": "", "title": "Event or brand", "purpose": "Purpose" }
+  ]
+}
