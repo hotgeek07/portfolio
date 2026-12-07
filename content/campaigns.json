@@ -1,7 +1,19 @@
 {
   "items": [
-    { "image": "", "campaign": "Campaign name", "platform": "Instagram" },
-    { "image": "", "campaign": "Campaign name", "platform": "Instagram" },
-    { "image": "", "campaign": "Campaign name", "platform": "X" }
+    {
+      "image": "/assets/uploads/bobo-cd.png",
+      "campaign": "Campaign Name",
+      "platform": "Instagram"
+    },
+    {
+      "image": "/assets/uploads/bigi-cd.png",
+      "campaign": "Campaign name",
+      "platform": "Instagram"
+    },
+    {
+      "image": "/assets/uploads/beloxxi-cd.png",
+      "campaign": "Campaign name",
+      "platform": "X"
+    }
   ]
 }
