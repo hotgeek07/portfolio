@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
 
@@ -28,7 +28,7 @@
   </div>
 </header>
 
-<!-- Slide-in menu -->
+<!-- ================= SLIDE-IN MENU ================= -->
 <div class="menu" id="menu" aria-hidden="true">
   <div class="menu-overlay" data-close></div>
   <aside class="menu-panel" role="dialog" aria-label="Site menu">
@@ -56,7 +56,7 @@
       </nav>
     </div>
 
-      <div class="menu-contact">
+    <div class="menu-contact">
       <p class="menu-label">Get in touch</p>
       <div class="menu-contact-row">
         <a class="menu-mail" href="mailto:soluadetestimony45@gmail.com">soluadetestimony45@gmail.com</a>
@@ -69,14 +69,14 @@
 
 <main id="top">
 
-  <!-- =================  ================= -->
+  <!-- ================= HERO ================= -->
   <section class="wrap hero">
     <h1 class="reveal">
       <span class="line">I'm Isaiah, <span class="pill" aria-hidden="true"></span> I&nbsp;design</span>
       <span class="line">brands that&nbsp;<em>stick</em>.</span>
     </h1>
     <p class="reveal">A graphic designer in Lagos, Nigeria. I create logos, social media campaigns, and flyers that help startups and growing businesses look as good as they are.</p>
-      <a class="cv-btn" data-cv hidden href="#" target="_blank" rel="noopener"><span class="cv-text">Download CV</span> <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+    <a class="cv-btn" data-cv hidden href="#" target="_blank" rel="noopener"><span class="cv-text">Download CV</span> <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
     <div class="stats reveal">
       <div class="stat"><b data-count="280" data-suffix="+">280+</b><span>Designs delivered</span></div>
       <div class="stat"><b data-count="200" data-suffix="+">200+</b><span>Freelance visuals</span></div>
@@ -100,7 +100,7 @@
       </div>
     </section>
 
-    <!-- 01 LOGOS (filled from content/work.json) -->
+    <!-- 01 LOGOS (filled from the dashboard: content/logos.json) -->
     <section class="block" id="logos">
       <div class="wrap">
         <p class="eyebrow reveal">01 — Logos</p>
@@ -110,7 +110,7 @@
       <div class="marquee" data-speed="45"><div class="track" data-list="logos"></div></div>
     </section>
 
-    <!-- 02 SOCIAL CAMPAIGNS (filled from content/work.json) -->
+    <!-- 02 SOCIAL CAMPAIGNS (filled from the dashboard: content/campaigns.json) -->
     <section class="block" id="campaigns">
       <div class="wrap">
         <p class="eyebrow reveal">02 — Social media campaigns</p>
@@ -120,7 +120,7 @@
       <div class="marquee" data-speed="40"><div class="track" data-list="campaigns"></div></div>
     </section>
 
-    <!-- 03 FLYERS (filled from content/work.json) -->
+    <!-- 03 FLYERS (filled from the dashboard: content/flyers.json) -->
     <section class="block" id="flyers">
       <div class="wrap">
         <p class="eyebrow reveal">03 — Flyers</p>
@@ -174,15 +174,22 @@
     </div>
   </section>
 
-  <!-- ================= ABOUT ================= -->
-   <section class="block" id="about">
+  <!-- ================= ABOUT (with photo) ================= -->
+  <section class="block" id="about">
     <div class="wrap">
-      <p class="eyebrow reveal">About</p>
-      <h2 class="reveal">A designer who also <em>reads the code</em>.</h2>
-      <p class="lead reveal">I'm studying Software Engineering at Olabisi Onabanjo University. Knowing HTML, CSS, and Python means my designs reach developers in a form they can actually build.</p>
-      <div class="chips reveal">
-        <span>Brand Identity</span><span>Logo Design</span><span>Social Media Design</span><span>Digital Design</span>
-        <span>Typography</span><span>Photo Manipulation &amp; Retouching</span><span>Brand Consistency</span>
+      <div class="about-grid">
+        <figure class="about-photo reveal">
+          <img src="assets/me.png" alt="Portrait of Isaiah Adeyinka" loading="lazy">
+        </figure>
+        <div>
+          <p class="eyebrow reveal">About</p>
+          <h2 class="reveal">A designer who also <em>reads the code</em>.</h2>
+          <p class="lead reveal">I'm studying Software Engineering at Olabisi Onabanjo University. Knowing HTML, CSS, and Python means my designs reach developers in a form they can actually build.</p>
+          <div class="chips reveal">
+            <span>Brand Identity</span><span>Logo Design</span><span>Social Media Design</span><span>Digital Design</span>
+            <span>Typography</span><span>Photo Manipulation &amp; Retouching</span><span>Brand Consistency</span>
+          </div>
+        </div>
       </div>
       <div class="cols reveal">
         <div><h3>Tools</h3><p>Adobe Photoshop<br>Adobe Illustrator</p></div>
@@ -227,6 +234,6 @@
 
 <div id="lb" aria-hidden="true"><img alt=""></div>
 
-<script src="script.js?v=3"></script>
+<script src="script.js?v=6"></script>
 </body>
 </html>
