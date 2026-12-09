@@ -30,6 +30,10 @@
     {
       "platform": "X",
       "image": "/assets/uploads/fuel-2.png"
+    },
+    {
+      "platform": "X",
+      "image": "/assets/uploads/applyboard_08.png"
     }
   ]
 }
